@@ -1,0 +1,228 @@
+{
+  "heading": "GSG4Math_Addition With Carry Over, Addition Word Problems",
+  "topics": [
+    {
+        "heading": "Addition With Carry Over, Addition Word Problems",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Mira adds 2,185 and 292 and says the total is 2,477. <BR>Is this statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Sophie says the value of P is 7.<BR> Is her statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["Maryam says the value of P is 3.<BR> Is her statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Abbey adds 8,259 and 1,127. She says the total is 9,386.<BR> Is she correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Mary adds 4,656 and 4,726. She says the total is 9,382.<BR> Is she correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["Zara adds 3,537 and 2,744. She says the total is 6,381.<BR> Is she correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["<div style='display:flex'><div style='width='50%''>Addition A:<br><img width='40%' src='./assests/images/question/19.png'></div><div style='width='50%''>Addition B:<br><img width='40%' src='./assests/images/question/18.png'></div></div>Which addition is right?"],
+    "options": [
+      { "text": "Addition A" },
+      { "text": "Addition B" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["<div style='display:flex'><div style='width='50%''>Addition A:<br><img width='40%' src='./assests/images/question/20.png'></div><div style='width='50%''>Addition B:<br><img width='40%' src='./assests/images/question/21.png'></div></div>Which addition is right?"],
+    "options": [
+      { "text": "Addition A" },
+      { "text": "Addition B" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Find the missing digits."],
+    "type": "addition",
+    "layout": {
+    "carry": ["1",null,"1",null,null],
+    "top": ["4", "6", "4", "2", "3"],
+    "bottom": ["3", "9", "2", "9", "4"],
+    "result": ["_","5","_","1","7"]
+  },
+  "input": ["", ""],
+  "answer": ["8", "7"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["Find the missing digits."],
+    "type": "addition",
+    "layout": {
+    "carry": [null,null,null,"1",null],
+    "top": ["5", "6", "2", "3", "9"],
+    "bottom": ["3", "_", "2", "_", "7"],
+    "result": ["8","8","5","7","6"]
+  },
+  "input": ["", ""],
+  "answer": ["2", "3"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["Fill in the blanks to find the missing digits."],
+    "type": "addition",
+    "layout": {
+    "carry": [null,"1",null,"1",null],
+    "top": ["1", "4", "6", "3", "7"],
+    "bottom": ["1", "_", "6", "_", "8"],
+    "result": ["2","7","2","6","5"]
+  },
+  "input": ["", ""],
+  "answer": ["2", "2"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["When 200 is added to a number, only the hundreds digit changes. Which number could be the original number?"],
+    "options": [
+      { "text": "4884" },
+      { "text": "4659" },
+      { "text": "4892" },
+      { "text": "4938" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["When 400 is added to a number, only the hundreds digit changes.<br> Which number could be the original number?"],
+    "options": [
+      { "text": "6783" },
+      { "text": "6459" },
+      { "text": "6918" },
+      { "text": "6847" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["When 30 is added to a number, only the tens digit changes.<br> Which number could be the original number?"],
+    "options": [
+      { "text": "A) 4678" },
+      { "text": "B) 4529" },
+      { "text": "C) 4691" },
+      { "text": "Both A and B" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["Emma makes the largest five-digit number.<br> Noah makes the smallest five-digit number.<br> What is the sum of their numbers?"],
+    "options": [
+      { "text": "109999" },
+      { "text": "100999" },
+      { "text": "110000" },
+      { "text": "111111" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Emma makes the largest four-digit number. Noah makes the smallest four-digit number.<br> What is the sum of their numbers?"],
+    "options": [
+      { "text": "9999" },
+      { "text": "10999" },
+      { "text": "11000" },
+      { "text": "9000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Oliver makes the largest five-digit number with all digits different. <br>Ethan makes the smallest five-digit number with all digits different.<br> What is the total of their numbers?"],
+    "options": [
+      { "text": "108999" },
+      { "text": "109876" },
+      { "text": "110864" },
+      { "text": "111111" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Oliver makes the largest four-digit number with all digits different. <br>Ethan makes the smallest four-digit number with all digits different. <br>Their numbers add up to?"],
+    "options": [
+      { "text": "18899" },
+      { "text": "9999" },
+      { "text": "11000" },
+      { "text": "10899" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": ["Zara is doing this puzzle:<br>Write the same whole number into each box to make the sentences true.<br>_ + 6 is bigger than 10<br>_ + _ is less than 18 <br>Zara realises that there is more than one correct answer. How many different correct answers are there?"],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["Leo is doing this puzzle: Write the same whole number into each box to make the sentences true.<br>_ + 7 is bigger than 13<br>_ + _ is less than 22<br>Leo realises that there is more than one correct answer.Which of the following are the correct answers?"],
+    "options": [
+      { "text": "6 only" },
+      { "text": "7 and 8" },
+      { "text": "7, 8 and 9" },
+      { "text": "7, 8, 9 and 10" }
+    ],
+    "answer": 3
+  }
+]
+
+
+      }
+  ]
+}
